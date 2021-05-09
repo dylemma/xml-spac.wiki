@@ -40,7 +40,7 @@ These are the changes that will almost-certainly break something for you.
 - Transformer's `parallel` renamed to `merge`
 - Transformer's `parallelEither` renamed to `mergeEither`
 - Transformer's `parseWith` renamed to `into`.
-  - Removed the `parseWith` signature that took a "debug name"
+  - Removed the `parseWith` signature that took a "debug name" - use `.into(...).withName(...)` instead
   - Deprecated the `>>` operator version of this method
 - Transformer's `andThen` renamed to `through`
   - Deprecated the `>>` operator version of this method
