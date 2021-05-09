@@ -68,6 +68,7 @@ These are the changes that will almost-certainly break something for you.
 - `Parser[In, Out]` no longer extends `Any => Parser[In, Out]`
 - Parser's `parse` method now operates in terms of the new `Parsable` typeclass. `ConsumableLike` has been removed.
   - Parser now also has a `parseF` method which lifts execution into a given `F[_]` effect context
+  - One major consequence of this change is that you can no longer directly call `parse` on an InputStream or Reader; you must first wrap that stream/reader in a `cats.effect.Resource` to encapsulate the open/close semantics.
 
 ## Import Changes
 
