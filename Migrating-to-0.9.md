@@ -1,8 +1,8 @@
-# Migrating to 0.9
-
 A lot changed in 0.9. Some huge features were implemented, but doing so required rewriting most of the library from the ground up. Some classes/methods are gone, some are refactored, some are renamed. I tried to ease the pain by providing old values/aliases as deprecated versions of themselves, but coverage isn't 100%.
 
-## The Most Obvious Changes
+## The Most Influential Changes
+
+These are the changes that will almost-certainly break something for you.
 
 - Any `XML`-prefixed class or value has been renamed to use `Xml` (with lower-case "ml")
 - `XMLSplitter(...)` becomes `Splitter.xml(...)`
